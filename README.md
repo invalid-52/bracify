@@ -9,14 +9,17 @@
     <img src="https://img.shields.io/badge/Vite-6-633dcc?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite 6" />
     <img src="https://img.shields.io/badge/CodeMirror-6-262520?style=flat-square" alt="CodeMirror 6" />
   </p>
-  <p><a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#development">Development</a> · <a href="#privacy-and-limits">Privacy</a></p>
+  <p>
+    <a href="https://bracify.vercel.app/"><img alt="Open Bracify" src="https://img.shields.io/badge/Open_Bracify-CE3513?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
+  </p>
+  <p><a href="https://bracify.vercel.app/#formatter">Open formatter</a> · <a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#development">Development</a> · <a href="#privacy-and-limits">Privacy</a></p>
 </div>
 
 ![Bracify's Editorial landing page with vermilion braces and the playground link](docs/screenshots/landing.jpg)
 
 ## A first session
 
-Choose **Try playground** and paste the example below. Select **Sort keys**, then **Open in formatter**. The original text stays on the left and the sorted result appears on the right. The identifier keeps every digit.
+Choose [**Try playground**](https://bracify.vercel.app/#playground) and paste the example below. Select **Sort keys**, then **Open in formatter**. The original text stays on the left and the sorted result appears on the right. The identifier keeps every digit.
 
 ```json
 {
@@ -178,7 +181,7 @@ Masking only covers the field names you specify. Review the result and the [secu
 
 ## Releases and contributions
 
-**v1.0.0** is the first stable release. See the [changelog](CHANGELOG.md) and [contribution guide](CONTRIBUTING.md).
+**[v1.0.0](https://github.com/invalid-52/bracify/releases/tag/v1.0.0)** is the first stable release. Download the **Bracify.html** attachment to use the complete toolkit offline, or get the source archive to build it yourself. See the [changelog](CHANGELOG.md) and [contribution guide](CONTRIBUTING.md).
 
 Bracify follows the original [JSON Formatter](https://github.com/berkinyilmaz/json-formatter) project referenced in the supplied design kit. Third-party [runtime notices](public/NOTICES.txt) and [font licenses](public/fonts) accompany the app.
 
