@@ -519,9 +519,6 @@ footer strong {
   letter-spacing: 0.065em;
   color: var(--sub);
 }
-.heart {
-  color: #f66f53;
-}
 .editor,
 .cm-editor {
   height: 100%;

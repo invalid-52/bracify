@@ -128,7 +128,7 @@ async function landing() {
   await page.goto(target.href);
   await visible(".landing");
   assert.equal(await app.isVisible(), false);
-  await contains(".colophon", "RHLIVERSE");
+  await contains(".colophon", "Crafted by RHLIVERSE");
   await page.setViewportSize({ width: 390, height: 844 });
   await click("Toggle navigation");
   await link("FAQ");
@@ -197,7 +197,7 @@ async function landing() {
   await page.goto(target.href);
   await link("Open formatter");
   await visible(".sky");
-  await contains("footer", "RHLIVERSE");
+  await contains("footer", "Crafted by RHLIVERSE");
 }
 
 async function themes() {

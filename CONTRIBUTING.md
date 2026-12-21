@@ -27,7 +27,7 @@ npm run test:browser
 npm run audit:ui
 ```
 
-The browser tests start a local production preview and use synthetic documents. For visual changes, inspect phone, tablet and desktop widths and include representative screenshots in your pull request. Run `npm run screenshots` when the README gallery needs updating.
+The browser tests start a local production preview and use synthetic documents. For visual changes, inspect phone, tablet and desktop widths and include representative screenshots in your pull request. Run `npm run screenshots` to refresh the reference captures.
 
 ## Submit a pull request
 

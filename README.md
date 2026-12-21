@@ -12,10 +12,8 @@
   <p>
     <a href="https://bracify.vercel.app/"><img alt="Open Bracify" src="https://img.shields.io/badge/Open_Bracify-CE3513?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
   </p>
-  <p><a href="https://bracify.vercel.app/#formatter">Open formatter</a> · <a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#development">Development</a> · <a href="#privacy-and-limits">Privacy</a></p>
+  <p><a href="https://bracify.vercel.app/#formatter">Open formatter</a> · <a href="#tools">Tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#development">Development</a> · <a href="#privacy-and-limits">Privacy</a></p>
 </div>
-
-![Bracify's Editorial landing page with vermilion braces and the playground link](docs/screenshots/landing.jpg)
 
 ## A first session
 
@@ -33,19 +31,7 @@ Choose [**Try playground**](https://bracify.vercel.app/#playground) and paste th
 2. Press **Ctrl / ⌘ + K** and enter `mask email`. Review the preview, then choose **Apply changes**. The email becomes `"[hidden]"`.
 3. Run `rename user_id to customer_id` and review the change. Use **Download JSON** to save your output before leaving.
 
-## Gallery
-
-The landing page opens first. **Open formatter** starts in Airship on a fresh visit. Use **Customize → Formatter theme** to switch designs without losing your work.
-
-![Airship workspace with two syntax-highlighted code panes beneath a lavender pixel-art sky](docs/screenshots/airship.jpg)
-
-| Editorial                                                                                                 | Airship at night                                                                             |
-| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [![Ivory editor with vermilion controls](docs/screenshots/editorial.jpg)](docs/screenshots/editorial.jpg) | [![Airship workspace in night mode](docs/screenshots/night.jpg)](docs/screenshots/night.jpg) |
-
-**Graph view** gives each nested record a card. Click a field to inspect it, follow a branch, or zoom out for context.
-
-![Interactive graph with connected tools and settings cards](docs/screenshots/graph.jpg)
+On your first visit, **Open formatter** starts in Airship. Use **Customize → Formatter theme** to switch designs without losing your work.
 
 ## Tools
 
@@ -157,7 +143,7 @@ npm run test:browser
 npm run audit:ui
 ```
 
-The browser suite uses an isolated clipboard substitute and synthetic documents. It checks 25 viewport widths from 320 to 1,920 pixels. The accessibility suite scans ten interface states. Automated checks complement manual keyboard and screen-reader testing. Use `npm run screenshots` to regenerate the gallery.
+The browser suite uses an isolated clipboard substitute and synthetic documents. It checks 25 viewport widths from 320 to 1,920 pixels. The accessibility suite scans ten interface states. Automated checks complement manual keyboard and screen-reader testing. Use `npm run screenshots` to capture the built application for visual review.
 
 ### Deploy on Vercel
 
@@ -187,5 +173,5 @@ Bracify follows the original [JSON Formatter](https://github.com/berkinyilmaz/js
 
 <div align="center">
   <img src="public/art/airship.svg" width="40" alt="" /><br/>
-  Built with ♥ by <strong>RHLIVERSE</strong>
+  Crafted by <strong>RHLIVERSE</strong>
 </div>

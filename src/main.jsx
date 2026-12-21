@@ -1024,7 +1024,7 @@ function App() {
                 Processed locally in your browser
               </span>
               <span>
-                Built with ♥ by <strong>RHLIVERSE</strong>
+                Crafted by <strong>RHLIVERSE</strong>
               </span>
             </footer>
             {panel && (

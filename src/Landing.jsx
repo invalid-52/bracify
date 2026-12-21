@@ -469,7 +469,7 @@ export function Landing({ transfer, motion }) {
       <div role="contentinfo" className="colophon page-width">
         <Brand />
         <span>
-          Built with <span className="heart">♥</span> by <b>RHLIVERSE</b>
+          Crafted by <b>RHLIVERSE</b>
         </span>
         <a className="text-link" href="#home" onClick={scrollToSection}>
           Back to top <ArrowUp size={16} />

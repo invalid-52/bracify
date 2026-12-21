@@ -479,9 +479,6 @@ a:focus-visible,
 .colophon .wordmark {
   font-size: 24px;
 }
-.colophon .heart {
-  color: #c53614;
-}
 .colophon b {
   font: 700 13px var(--display);
   letter-spacing: 0.07em;
@@ -577,9 +574,6 @@ a:focus-visible,
 .app .pane-head h2 {
   letter-spacing: -0.025em;
   font-weight: 670;
-}
-.app .heart {
-  color: #e74a22;
 }
 @media (max-width: 1080px) {
   .page-width {
