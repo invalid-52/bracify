@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48" fill="#ee4322">
+  <path id="left" d="M23 2C13 2 9 6 9 15c0 5-2 6-7 6v6c5 0 7 1 7 6 0 9 4 13 14 13v-7c-5 0-6-2-6-7 0-4-2-7-6-8 4-1 6-4 6-8 0-5 1-7 6-7Z"/>
+  <use href="#left" transform="translate(54) scale(-1 1)"/>
+  <circle cx="27" cy="24" r="5.2"/>
+</svg>

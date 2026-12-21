@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 36" fill="#7043f0">
+<path id="brace" d="M17 2h-6v2H7v10H5v1H2v6h3v1h2v10h4v2h6v-6h-4v-8h-2v-4h2V8h4Z"/>
+<use href="#brace" transform="translate(44) scale(-1 1)"/>
+<path fill="#ff8129" d="M21 10h2v4h2v2h3v4h-3v2h-2v4h-2v-4h-2v-2h-3v-4h3v-2h2Z"/>
+</svg>

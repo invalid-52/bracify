@@ -1,0 +1,48 @@
+{
+  "name": "bracify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.test.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "portable": "node scripts/portable.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:browser": "node tests/browser.mjs",
+    "audit:ui": "node tests/audit.mjs",
+    "screenshots": "node tests/audit.mjs --screenshots"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.8.1",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/language": "^6.11.0",
+    "@codemirror/search": "^6.5.10",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.37.0",
+    "@lezer/highlight": "^1.2.1",
+    "lucide-react": "0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^6.4.1"
+  },
+  "author": "RHLIVERSE",
+  "description": "Format, validate, visualize and transform JSON locally in your browser.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/invalid-52/bracify.git"
+  }
+}

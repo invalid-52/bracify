@@ -1,0 +1,423 @@
+@font-face {
+  font-family: Space;
+  src: url("/fonts/space-grotesk.woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+.app[data-design="Airship"] {
+  --page: #f5f5fc;
+  --paper: white;
+  --tint: #f9f9fe;
+  --muted: #63657e;
+  --ink: #181932;
+  --sub: #464860;
+  --rule: #e4e4f0;
+  --hover: #efeff8;
+  --shadow: 0 12px 38px #2423610b, 0 2px 5px #25244806;
+  --string: #08775f;
+  --key: #653dcc;
+  --number: #bd540a;
+  --boolean: #c02378;
+  --null: #6c6b80;
+  --green: #077458;
+  --mint: #e1f8ef;
+  --red: #c83150;
+  --pink: #fff0f4;
+  --mono: JB, monospace;
+  --hero: clamp(190px, 15.8vw, 258px);
+}
+.app[data-design="Airship"][data-theme="night"] {
+  --paper: #1b1a2c;
+  --page: #100f1e;
+  --tint: #201f33;
+  --ink: #f8f7ff;
+  --sub: #d6d3eb;
+  --muted: #aaa7c3;
+  --rule: #35334a;
+  --hover: #302e47;
+  --key: #b69aff;
+  --string: #64d8b1;
+  --number: #ffad61;
+  --boolean: #ff82c0;
+  --null: #b2b1cd;
+  --green: #66dfb8;
+  --mint: #133b34;
+  --pink: #422735;
+  --red: #ff91a9;
+}
+.sky {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: calc(var(--hero) + 100px);
+  background: linear-gradient(105deg, #f4efff, #eadfff 38%, #c4adff);
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+}
+[data-theme="night"] .sky {
+  background: linear-gradient(110deg, #14122c, #15112b);
+}
+.sky-image {
+  position: absolute;
+  right: 0;
+  width: min(74%, 1220px);
+  top: calc(var(--hero) * 0.51);
+  height: auto;
+  aspect-ratio: 3;
+  transform: translateY(-50%);
+  background-size: cover;
+  background-position: center;
+  mask-image: linear-gradient(to right, transparent, #000 33%);
+  transition: opacity 0.6s;
+}
+.day {
+  background-image: url(/art/day.webp);
+}
+.night {
+  background-image: url(/art/night.webp);
+  opacity: 0;
+}
+[data-theme="night"] .night {
+  opacity: 1;
+}
+[data-theme="night"] .day {
+  opacity: 0;
+}
+.sky:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent calc(var(--hero) - 4px),
+    var(--page) 100%
+  );
+}
+.star {
+  position: absolute;
+  background: white;
+  width: 10px;
+  aspect-ratio: 1;
+  clip-path: polygon(
+    40% 0,
+    60% 0,
+    60% 30%,
+    70% 30%,
+    70% 40%,
+    100% 40%,
+    100% 60%,
+    70% 60%,
+    70% 70%,
+    60% 70%,
+    60% 100%,
+    40% 100%,
+    40% 70%,
+    30% 70%,
+    30% 60%,
+    0 60%,
+    0 40%,
+    30% 40%,
+    30% 30%,
+    40% 30%
+  );
+  animation: shine 3.4s ease-in-out infinite;
+}
+@keyframes shine {
+  0%,
+  100% {
+    opacity: 0.32;
+    transform: scale(0.65) translateY(2px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) translateY(-4px);
+  }
+}
+.intro {
+  height: var(--hero);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 13px;
+}
+.intro h1 {
+  font:
+    700 clamp(46px, 4.65vw, 78px)/1.02 Space,
+    DM,
+    sans-serif;
+  letter-spacing: -0.072em;
+  margin-left: -0.05em;
+}
+.intro h1 span {
+  color: var(--a);
+}
+.intro p {
+  font-size: clamp(16px, 1.25vw, 21px);
+  color: var(--sub);
+  letter-spacing: -0.022em;
+  font-weight: 470;
+}
+@media (min-width: 1680px) {
+  .sky-image {
+    right: max(0px, calc(50% - 980px));
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 33%,
+      #000 87%,
+      transparent
+    );
+  }
+}
+@media (min-width: 801px) and (max-height: 845px) {
+  .app[data-design="Airship"] {
+    --hero: clamp(155px, 22.3svh, 190px);
+  }
+  .sky-image {
+    width: calc(var(--hero) * 4.85);
+    max-width: 72%;
+    right: 0;
+  }
+  .intro {
+    gap: 9px;
+  }
+  .intro h1 {
+    font-size: clamp(46px, 4.35vw, 63px);
+  }
+}
+@media (max-width: 1080px) {
+  .app[data-design="Airship"] {
+    --hero: 168px;
+  }
+  .sky-image {
+    min-width: 665px;
+  }
+  .intro p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 925px) {
+  .sky-image {
+    width: 77%;
+    min-width: 620px;
+  }
+}
+@media (max-width: 800px) {
+  .app[data-design="Airship"] {
+    --hero: 150px;
+  }
+  .sky-image {
+    width: 80%;
+    min-width: 560px;
+  }
+  .intro h1 {
+    font-size: clamp(32px, 5.25vw, 43px);
+  }
+  .intro {
+    gap: 8px;
+  }
+  .intro p {
+    max-width: 46%;
+    font-size: 14px;
+  }
+}
+@media (max-width: 650px) {
+  .app[data-design="Airship"] {
+    --hero: 206px;
+  }
+  .intro {
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding-top: 20px;
+    gap: 6px;
+  }
+  .intro h1 {
+    font-size: clamp(32px, 9.4vw, 43px);
+    letter-spacing: -0.065em;
+  }
+  .intro p {
+    font-size: clamp(12px, 3.5vw, 15px);
+    max-width: 100%;
+  }
+  .sky {
+    height: calc(var(--hero) + 52px);
+  }
+  .sky-image {
+    width: max(138%, 558px);
+    min-width: 0;
+    right: auto;
+    left: 50%;
+    top: calc(var(--hero) - 58px);
+    transform: translate(-62.5%, -50%);
+    mask-image: linear-gradient(to bottom, transparent 8%, #000 33%);
+  }
+  .sky:after {
+    background: linear-gradient(
+      transparent calc(var(--hero) - 10px),
+      var(--page) calc(var(--hero) + 32px)
+    );
+  }
+  .star:nth-of-type(3n + 1) {
+    display: none;
+  }
+}
+@media (min-width: 480px) and (max-width: 650px) {
+  .app[data-design="Airship"] {
+    --hero: 242px;
+  }
+  .sky-image {
+    top: calc(var(--hero) - 76px);
+    width: 115%;
+  }
+}
+.sky {
+  height: calc(var(--hero) + 44px);
+}
+.sky:after {
+  background: linear-gradient(
+    transparent calc(var(--hero) - 4px),
+    var(--page) 100%
+  );
+}
+.sky:before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  width: 60px;
+  height: 2px;
+  top: 17%;
+  right: 12%;
+  background: linear-gradient(to left, transparent, #fff9);
+  box-shadow: -5px 2px 0 -0.5px #ffffff69;
+  animation: trail 12s 3s infinite both;
+  pointer-events: none;
+}
+@keyframes trail {
+  0% {
+    opacity: 0;
+    transform: translate(25px, -5px) rotate(-12deg);
+  }
+  5% {
+    opacity: 0.96;
+  }
+  17%,
+  100% {
+    opacity: 0;
+    transform: translate(-165px, 35px) rotate(-12deg);
+  }
+}
+.intro h1,
+.intro p {
+  animation: appear 0.48s 0.03s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.intro p {
+  animation-delay: 0.13s;
+}
+@media (max-width: 650px) {
+  .sky:before {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky:before {
+    display: none;
+  }
+}
+.still .sky:before {
+  display: none;
+}
+.sky-image {
+  animation: glide 13s ease-in-out infinite;
+}
+@keyframes glide {
+  0%,
+  100% {
+    translate: 0 -2px;
+  }
+  50% {
+    translate: 0 3px;
+  }
+}
+.intro {
+  display: flex;
+}
+.intro h1:focus {
+  outline: none;
+}
+.app[data-design="Airship"] header {
+  background: var(--paper);
+}
+.app[data-design="Airship"] .wordmark,
+.app[data-design="Airship"] .pane-head h2 {
+  font-family: Space, DM, sans-serif;
+}
+.app[data-design="Airship"] .wordmark {
+  font-weight: 700;
+  letter-spacing: -0.056em;
+}
+.app[data-design="Airship"].focus :is(.sky, .intro) {
+  display: none;
+}
+.design-picker {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.design-picker strong {
+  grid-column: 1/-1;
+  font-weight: 600;
+}
+.design-picker .theme-option {
+  display: block;
+  padding: 4px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  text-align: left;
+  color: var(--ink);
+}
+.design-picker .theme-option[aria-pressed="true"] {
+  color: var(--a);
+  background: var(--soft);
+  border-color: var(--a);
+  box-shadow: 0 0 0 1px var(--a);
+}
+.theme-option .thumbnail {
+  height: 79px;
+  display: block;
+  border-radius: 8px;
+}
+.thumbnail.airship {
+  background: url(/art/day.webp) 68% 48% / cover no-repeat;
+}
+[data-theme="night"] .thumbnail.airship {
+  background-image: url(/art/night.webp);
+}
+.thumbnail.editorial {
+  background: #faf9f5 url(/art/brace-sculpture.webp) center / auto 93% no-repeat;
+  background-blend-mode: multiply;
+}
+.theme-option span:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 7px 5px;
+  gap: 5px;
+  font-size: 13px;
+}
+@media (max-width: 420px) {
+  .theme-option .thumbnail {
+    height: 63px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky-image,
+  .star,
+  .sky:before,
+  .intro h1,
+  .intro p {
+    animation: none !important;
+    transition: none !important;
+  }
+}
